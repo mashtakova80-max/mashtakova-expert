@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Поисковые краулеры нейросетей — разрешены явно
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: YandexBot
+Allow: /
+User-agent: Googlebot
+Allow: /
+User-agent: bingbot
+Allow: /
+
+Sitemap: https://mashtakova80-max.github.io/mashtakova-expert/sitemap.xml
